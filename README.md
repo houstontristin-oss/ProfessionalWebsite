@@ -56,6 +56,12 @@ The portfolio does not use a frontend framework or its own database. Technologie
 
 | Project | Description |
 | --- | --- |
+| [SocialMediaLite](projects/social-media-lite.html) | A database-backed social networking application modernized into a tested REST API with authentication, relational data models, and automated quality gates. |
+| [Full-Stack Portfolio](projects/career-website.html) | A responsive portfolio with a separately deployed Express backend, validated contact requests, automated integration tests, and request tracing. |
+| [Differential Privacy](projects/dataset-privacy.html) | A collaborative experimental study of privacy-preserving statistical queries and machine learning using the COMPAS dataset. |
+| [Gym Operations Lab](projects/gym-operations.html) | An independent, discovery-led engineering project exploring recurring operational problems in fitness facilities, with a focus on requirements and measurable outcomes. |
+| [Database Query Tool](projects/database-query-tool.html) | SQL-like query parsing and Firestore integration. |
+| [Catamount CPU](projects/catamount-cpu.html) | Team-built simulated 16-bit processor. |
 | [Dracclivity](projects/dracclivity.html) | An original 2D precision platformer in development using Godot and GDScript. |
 | [Coders of Catan](projects/coders-of-catan.html) | A team-developed Python/Arcade project featuring board rendering and interactive visual systems. |
 | [Database Systems](projects/databases.html) | An academic gym management database project using SQLite, Python, Flask, and attendance analytics. |
